@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BookVerse Reviews</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom right, #e8d9c4, #f5efe6);
+    background-size: 300% 300%;
+    animation: bgAnim 10s ease infinite;
+  }
+
+  @keyframes bgAnim {
+    0% { background-position: 0% 0%; }
+    50% { background-position: 100% 100%; }
+    100% { background-position: 0% 0%; }
+  }
+
+  header {
+    position: fixed;
+    width: 100%;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-size: 22px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(6px);
+    z-index: 1000;
+  }
+
+  header a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+  }
+
+  .hero {
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(0,0,0,0.4);
+    background: url('https://images.unsplash.com/photo-1514894780887-121968d00567') center/cover no-repeat;
+  }
+
+  .hero h1 {
+    font-size: 50px;
+    margin: 0;
+  }
+
+  section {
+    padding: 60px 40px;
+  }
+
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 32px;
+  }
+
+  .review-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+  .card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  }
+
+  .card h3 {
+    margin: 0;
+  }
+
+  .rating {
+    color: #f4b400;
+    font-size: 20px;
+    margin: 5px 0;
+  }
+
+  #reviewForm {
+    max-width: 450px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  }
+
+  input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    background: #c49a6c;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">BookVerse Reviews</div>
+  <nav>
+    <a href="#reviews">Reviews</a>
+    <a href="#genres">Genres</a>
+    <a href="#submitReview">Submit Review</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Discover. Read. Review.</h1>
+</div>
+
+<section id="reviews">
+  <h2>Featured Book Reviews</h2>
+  <div class="review-grid">
+    <div class="card">
+      <h3>The Alchemist</h3>
+      <div class="rating">★★★★☆</div>
+      <p>A beautiful journey of dreams, destiny, and self-discovery.</p>
+    </div>
+
+    <div class="card">
+      <h3>Atomic Habits</h3>
+      <div class="rating">★★★★★</div>
+      <p>Practical and life-changing strategies for building good habits.</p>
+    </div>
+
+    <div class="card">
+      <h3>Harry Potter</h3>
+      <div class="rating">★★★★★</div>
+      <p>A magical world filled with adventure and heart.</p>
+    </div>
+  </div>
+</section>
+
+<section id="genres">
+  <h2>Genres</h2>
+  <div class="review-grid">
+    <div class="card">Fantasy</div>
+    <div class="card">Romance</div>
+    <div class="card">Mystery</div>
+    <div class="card">Thriller</div>
+    <div class="card">Science Fiction</div>
+    <div class="card">Biography</div>
+  </div>
+</section>
+
+<section id="submitReview">
+  <h2>Submit Your Review</h2>
+  <div id="reviewForm">
+    <label>Book Title</label>
+    <input type="text" placeholder="Enter book title">
+
+    <label>Genre</label>
+    <select>
+      <option>Fantasy</option>
+      <option>Romance</option>
+      <option>Mystery</option>
+      <option>Thriller</option>
+      <option>Science Fiction</option>
+      <option>Biography</option>
+    </select>
+
+    <label>Rating</label>
+    <select>
+      <option>★★★★★</option>
+      <option>★★★★☆</option>
+      <option>★★★☆☆</option>
+      <option>★★☆☆☆</option>
+      <option>★☆☆☆☆</option>
+    </select>
+
+    <label>Your Review</label>
+    <textarea rows="4" placeholder="Write your thoughts..."></textarea>
+
+    <button>Submit Review</button>
+  </div>
+</section>
+
+</body>
+</html>
